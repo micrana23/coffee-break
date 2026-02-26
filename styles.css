@@ -1,0 +1,382 @@
+/* ===============================
+   HERO – CABECERA PRINCIPAL
+================================ */
+
+.hero {
+  position: relative;
+  height: 75vh;
+  min-height: 520px;
+  background: url("../img/hero.jpg") center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Capa oscura */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(40,25,15,0.6),
+    rgba(40,25,15,0.6)
+  );
+}
+
+/* Contenido */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  padding: 40px;
+  text-align: center;
+  color: #f5ede5;
+}
+
+.hero-content h1 {
+  font-size: 3.8rem;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  color: #f3e6d8;
+  text-shadow: 0 6px 18px rgba(0,0,0,0.6);
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  margin-bottom: 35px;
+  color: #f5ede5;
+}
+
+/* Botón */
+.hero-btn {
+  display: inline-block;
+  padding: 14px 34px;
+  border-radius: 40px;
+  background: #b35c1e;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #8b4513;
+  transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.6rem;
+  }
+}
+
+
+/* =========================================
+   ESTILOS BASE
+========================================= */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #faf6f1;
+}
+
+#menu {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #6b3e26;
+}
+
+/* =========================================
+   TARJETA DE CATEGORÍA
+========================================= */
+.categoria {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+}
+
+/* ENCABEZADO: IMAGEN + TÍTULO */
+.categoria-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.categoria-header img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.categoria-header h3 {
+  font-size: 1.8rem;
+  text-align: center;
+  margin: 0;
+  color: #6b3e26;
+}
+
+/* =========================================
+   LISTA DE PRODUCTOS
+========================================= */
+.productos {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* =========================================
+   TARJETA INDIVIDUAL DE PRODUCTO
+========================================= */
+.producto {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: #fdf6f0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  gap: 12px;
+  min-height: 60px;
+}
+
+/* CONTENEDOR DEL TEXTO (TÍTULO + DESCRIPCIÓN) */
+.producto-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.producto-info h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.producto-info p {
+  margin: 0;
+  color: #555;
+  line-height: 1.3;
+}
+
+/* PRECIO */
+.precio {
+  font-weight: bold;
+  color: #8b4513;
+  font-size: 1rem;
+  min-width: 60px;
+  text-align: right;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+/* TABLETS (desde 600px) */
+@media (min-width: 600px) {
+
+  .categoria-header {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .categoria-header img {
+    max-width: 220px;
+    height: 200px;
+  }
+
+  .categoria-header h3 {
+    font-size: 2rem;
+    text-align: left;
+  }
+
+  .precio {
+    font-size: 1.1rem;
+  }
+}
+
+/* ESCRITORIO (desde 992px) — UNA TARJETA DEBAJO DE OTRA */
+@media (min-width: 992px) {
+
+  #menu {
+    max-width: 1100px;
+  }
+
+  .categoria-header img {
+    max-width: 260px;
+    height: 220px;
+  }
+
+  .categoria-header h3 {
+    font-size: 2.1rem;
+  }
+
+  .precio {
+    font-size: 1.2rem;
+  }
+}
+
+/* ================================
+   GALERÍA DE FOTOS
+================================ */
+#galeria {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+}
+
+#galeria h2 {
+  margin-bottom: 30px;
+  color: #6b3e2e;
+  font-size: 2rem;
+}
+
+/* GRID DE IMÁGENES */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.galeria-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.galeria-img:hover {
+  transform: scale(1.03);
+}
+
+/* ================================
+   MODAL
+================================ */
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: rgba(0,0,0,0.8);
+}
+
+/* Imagen ampliada */
+.modal-contenido {
+  margin: auto;
+  display: block;
+  max-width: 80%;
+  max-height: 80vh;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.5);
+}
+
+/* Botón de cerrar */
+#cerrar {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ;
+}
+
+#cerrar:hover {
+  color: #ffb28a;
+}
+
+/* Ajuste escritorio */
+@media (min-width: 900px) {
+  .galeria-grid {
+    grid-template-columns: repeat(3, 1fr); /*3 columnas perfectas */
+  }
+}
+
+/* Ajuste móvil */
+@media (max-width: 600px) {
+  .galeria-img {
+    height: 160px;
+  }
+}
+
+
+
+
+
+/* FORMULARIO */
+#contacto {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+
+}
+
+form {
+  display: grid;
+  gap: 15px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  padding: 12px;
+  background: #8b4513;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #6a3410;
+}
+
+/* 📱 RESPONSIVE para móviles */
+@media (min-width: 768px) {
+  .categoria-header {
+    flex-wrap: nowrap;
+  }
+
+  .producto {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+

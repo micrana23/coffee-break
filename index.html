@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página web cafetería Coffe Break</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <section class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>Coffee Break</h1>
+
+    <p>
+      Coffee Break nació como un pequeño rincón para quienes disfrutan del buen café
+      y un ambiente acogedor. Queremos que cada visita sea una experiencia única
+      en un entorno cálido y relajado.
+    </p>
+
+    <a href="https://maps.google.com" target="_blank" class="hero-btn">
+      Ver ubicación en Google Maps
+    </a>
+  </div>
+</section>
+
+<section id="menu">
+  <h2>Menú Coffee Break</h2>
+
+  <div class="tarjetas-categorias">
+    <!-- Tarjeta Cafés -->
+    <article class="categoria">
+      <div class="categoria-header">
+        <img src="img/cafe.jpg" alt="Cafés" />
+        <h3>Cafés</h3>
+      </div>
+      <ul class="productos">
+        <li class="producto">
+          <div class="producto-info">
+             <h4>Café solo</h4>
+             <p>Aromático y recién molido.</p>
+          </div>
+          <span class="precio">1,20 €</span>
+        </li>
+        <li class="producto">
+          <div class="producto-info">
+             <h4>Café con leche</h4>
+             <p>Mezcla equilibrada con leche cremosa.</p>
+          </div>
+          <span class="precio">1,50 €</span>
+        </li>
+         <li class="producto">
+          <div class="producto-info">
+             <h4>Café bombón</h4>
+             <p>Café con leche condensada.</p>
+          </div>
+          <span class="precio">1,80 €</span>
+        </li>
+      </ul>
+    </article>
+
+    <!-- Tarjeta Pasteles -->
+    <article class="categoria">
+      <div class="categoria-header">
+        <img src="img/tarta.jpg" alt="Pasteles" />
+        <h3>Pasteles</h3>
+      </div>
+      <ul class="productos">
+        <li class="producto">
+          <div class="producto-info">
+             <h4>Brownie</h4>
+             <p>Chocolate puro con nueces.</p>
+          </div>
+          <span class="precio">2,00 €</span>
+        </li>
+        <li class="producto">
+          <div class="producto-info">
+             <h4>Tarta de manzana</h4>
+             <p>Hecha al estilo tradicional.</p>
+          </div> 
+          <span class="precio">2,50 €</span>
+        </li>
+         <li class="producto">
+          <div class="producto-info">
+             <h4>Tarta de queso</h4>
+             <p>Nuestra tarta más cremosa.</p>
+          </div> 
+          <span class="precio">2,80 €</span>
+        </li>
+      </ul>
+    </article>
+
+    <!-- Tarjeta Snacks -->
+    <article class="categoria">
+      <div class="categoria-header">
+        <img src="img/snack.jpg" alt="Snacks" />
+        <h3>Snacks</h3>
+      </div>
+      <ul class="productos">
+        <li class="producto">
+          <div class="producto-info">
+             <h4>Barrita multicereales</h4>
+             <p>Saludable y energética.</p>
+          </div>
+          <span class="precio">1,80 €</span>
+        </li>
+        <li class="producto">
+          <div class="producto-info">
+             <h4>Cookie con pepitas de chocolate</h4>
+             <p>Recien horneadas.</p>
+          </div> 
+          <spam class="precio">1,50 €</spam>
+        </li>
+         
+        </li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="galeria">
+  <h2>Echa un vistazo y conoce nuestra cafetería</h2>
+  <div class="galeria-grid">
+    <img src="img/galeria1.jpg" alt="Foto cafetería 1" class="galeria-img">
+    <img src="img/galeria2.jpg" alt="Foto cafetería 2" class="galeria-img">
+    <img src="img/galeria3.jpg" alt="Foto cafetería 3" class="galeria-img">
+    <img src="img/galeria4.jpg" alt="Foto cafetería 4" class="galeria-img">
+    <img src="img/galeria5.jpg" alt="Foto cafetería 5" class="galeria-img">
+    <img src="img/galeria6.jpg" alt="Foto cafetería 6" class="galeria-img">
+
+  </div>
+</section>
+
+<!--Modal -->
+
+<div id="modal" class="modal">
+  <span id="cerrar">&times;</span>
+  <img class="modal-contenido" id="modal-img">
+</div>
+<script src="galeria.js"></script>
+
+
+<!-- FORMULARIO -->
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <form id="contactForm" novalidate>
+    <div class="campo">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" required />
+    </div>
+
+    <div class="campo">
+      <label for="email">Email</label>
+      <input type="email" id="email" required />
+    </div>
+
+    <div class="campo">
+      <label for="telefono">Teléfono</label>
+      <input type="tel" id="telefono" pattern="[0-9]{9}" required />
+    </div>
+
+    <div class="campo">
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" required></textarea>
+    </div>
+
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+<script src="validacion.js"></script>
+</body>
+</html>
